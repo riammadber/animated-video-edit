@@ -1,0 +1,4 @@
+manim>=0.20.0
+faster-whisper>=1.1.0
+pillow>=11.0.0
+numpy>=2.0.0

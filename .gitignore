@@ -1,0 +1,40 @@
+# Environments & Dependencies
+.venv/
+venv/
+studio/node_modules/
+studio/.remotion/
+studio/dist/
+studio/out/
+
+# Model & Temp Caches
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+media/
+
+# Generated Assets & Heavy Media (keep folder structure via .gitkeep)
+*.mp4
+*.mkv
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+output/*
+!output/.gitkeep
+studio/public/audio/*
+!studio/public/audio/.gitkeep
+studio/public/manim/*
+!studio/public/manim/.gitkeep
+
+# Segment build artifacts (preserve core theme module)
+work/*
+!work/manim_scenes/
+work/manim_scenes/*
+!work/manim_scenes/nana_theme.py
+
+# OS / Editor
+.DS_Store
+Thumbs.db
